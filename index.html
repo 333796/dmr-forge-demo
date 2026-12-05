@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru" data-type="place">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#103b30">
+  <meta name="page-type" content="place">
+  <meta name="site-kind" content="other">
+  <meta name="page-kind" content="place">
+  <meta name="description" content="Кофейня «Конкурент». Выпечка, десерты, горячие и холодные напитки.">
+  <title>Конкурент — кофейня и пекарня</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/cup.webp" as="image">
+  <link rel="stylesheet" href="style.css?v=cup3d">
+  <script src="menu.js?v=reference" defer></script>
+  <script src="cup-model.js?v=1" defer></script>
+</head>
+<body id="top" data-header="dark">
+  <a href="#main" class="skip">К содержанию</a>
+  <header class="masthead">
+    <a class="wordmark" href="#top" aria-label="Кофейня «Конкурент», начало страницы">
+      <span class="brand-seal" aria-hidden="true">К</span><span><strong>Конкурент</strong><small>кофейня · пекарня</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Разделы сайта">
+      <a href="#about">О нас</a><a href="#menu">Меню</a><a href="#catalog">Заказ</a><a href="#contacts">Филиалы</a>
+    </nav>
+    <div class="header-actions">
+      <a class="contact-link" href="#contacts">Наши контакты</a>
+      <button class="basket-button" id="open-basket" type="button" aria-haspopup="dialog">
+        <span class="bag-icon" aria-hidden="true"></span><span>Заказ</span><span class="basket-count" id="basket-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title" data-scene="1" data-surface="dark">
+      <div class="frame hero-inner">
+        <h1 id="hero-title" data-enter><span>Больше,</span><em>чем кофе</em></h1>
+        <div class="hero-object" aria-hidden="true">
+          <span class="cup-shadow"></span>
+          <img class="hero-cup" src="assets/cup.webp" width="420" height="580" fetchpriority="high" alt="">
+          <canvas class="cup-model" id="cup-model" aria-hidden="true" hidden></canvas>
+          <img class="hero-bean bean-a" src="assets/bean.webp" width="45" height="70" alt="">
+          <img class="hero-bean bean-b" src="assets/bean.webp" width="45" height="70" alt="">
+          <img class="hero-bean bean-c" src="assets/bean.webp" width="45" height="70" alt="">
+          <img class="hero-bean bean-d" src="assets/bean.webp" width="45" height="70" alt="">
+        </div>
+        <div class="cup-controls" id="cup-controls" role="group" aria-label="Управление 3D-моделью стакана" hidden>
+          <button type="button" data-turn="-1" aria-label="Повернуть стакан влево"><i aria-hidden="true"></i></button>
+          <button type="button" data-turn="1" aria-label="Повернуть стакан вправо"><i aria-hidden="true"></i></button>
+        </div>
+        <div class="hero-bottom">
+          <div class="hero-quote"><p>«Кофе — это повод остановиться<br>и заметить утро».</p><span>Кофейня «Конкурент»</span></div>
+          <div class="hero-actions">
+            <a class="pill pill-cream" href="#catalog">Собрать заказ <span class="pill-tail" aria-hidden="true">↗</span></a>
+            <a class="pill pill-outline" href="#menu">Смотреть меню</a>
+          </div>
+          <a class="scroll-link" href="#about">Листай <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel cream about" id="about" aria-labelledby="about-title" data-scene="2" data-surface="light">
+      <div class="frame about-inner">
+        <figure class="about-photo"><img src="assets/ref-about.webp" alt="Капучино в окружении золотистых круассанов" width="600" height="600" loading="lazy"><span class="about-stamp" aria-hidden="true">К</span></figure>
+        <div class="about-copy">
+          <p class="eyebrow">О нас</p>
+          <h2 id="about-title">Печём с<br> шести утра.<br> <em>Варим до последнего гостя.</em></h2>
+          <p>Свежая выпечка к каждому кофе, зерно для эспрессо и фильтра и время на любимый напиток.</p>
+          <a class="small-link" href="#menu">Заглянуть в меню <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel green pastry" id="menu" aria-labelledby="pastry-title" data-scene="3" data-surface="dark">
+      <div class="ribbon" id="ribbon-bakery" aria-hidden="true"></div>
+      <div class="frame pastry-inner">
+        <div class="section-heading">
+          <p class="eyebrow">02 · Меню</p>
+          <h2 id="pastry-title">Выпечка <em>и кофе</em></h2>
+          <p>Начинаем с главного — с круассанов.</p>
+        </div>
+        <div class="features" id="features"></div>
+      </div>
+    </section>
+
+    <section class="panel cream coffee" id="coffee" aria-labelledby="coffee-title" data-scene="4" data-surface="light">
+      <div class="frame coffee-inner">
+        <div class="coffee-copy">
+          <div class="coffee-beans" aria-hidden="true">
+            <div><img src="assets/bean.webp" alt="" width="45" height="70" loading="lazy"></div>
+            <div><img src="assets/bean.webp" alt="" width="45" height="70" loading="lazy"></div>
+            <div><img src="assets/bean.webp" alt="" width="45" height="70" loading="lazy"></div>
+          </div>
+          <p class="eyebrow">03 · Кофейная карта</p>
+          <h2 id="coffee-title">Кофе <em>на каждый час</em></h2>
+          <p>Эспрессо, классика на молоке и холодный кофе. Выберите, что хочется сегодня.</p>
+        </div>
+        <div class="coffee-list" id="coffee-list" aria-label="Кофейная карта"></div>
+      </div>
+    </section>
+
+    <section class="panel green daily" aria-labelledby="daily-title" data-scene="5" data-surface="dark">
+      <div class="frame daily-inner">
+        <div class="daily-path" aria-hidden="true">
+          <svg viewBox="0 0 740 350" preserveAspectRatio="none"><path d="M-15 235C110 35 178 265 320 211S482 44 755 98" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 7"/></svg>
+          <div class="daily-item daily-first"><img src="assets/ref-card-croissant.webp" alt="" width="500" height="500" loading="lazy"><span>Классический круассан</span></div>
+          <div class="daily-item daily-middle"><img src="assets/ref-cinnamon.webp" alt="" width="500" height="500" loading="lazy"><span>Синнабон</span></div>
+          <div class="daily-item daily-last"><img src="assets/ref-card-chocolate.webp" alt="" width="500" height="500" loading="lazy"><span>Пан о шоколя</span></div>
+        </div>
+        <p class="eyebrow">04 · Свежее к кофе</p>
+        <h2 id="daily-title">Каждый день <em>заново</em></h2>
+      </div>
+    </section>
+
+    <section class="panel cream order" id="order" aria-labelledby="order-title" data-scene="6" data-surface="light">
+      <div class="ribbon" id="ribbon-order" aria-hidden="true"></div>
+      <div class="frame order-inner" id="catalog">
+        <header class="order-heading">
+          <h2 id="order-title">Соберите <em>заказ</em></h2>
+          <ol class="order-steps" id="order-steps" aria-label="Этапы заказа">
+            <li aria-current="step"><span>1</span> Выбор</li><li><span>2</span> Детали</li><li><span>3</span> Готово</li>
+          </ol>
+        </header>
+        <div class="order-layout">
+          <div class="catalog">
+            <div class="filters" id="filters" role="group" aria-label="Категория меню">
+              <button type="button" data-filter="all" aria-pressed="true">Все</button>
+              <button type="button" data-filter="pastry" aria-pressed="false">Выпечка</button>
+              <button type="button" data-filter="coffee" aria-pressed="false">Горячий кофе</button>
+              <button type="button" data-filter="cold" aria-pressed="false">Холодные напитки</button>
+              <button type="button" data-filter="dessert" aria-pressed="false">Десерты</button>
+              <button type="button" data-filter="other" aria-pressed="false">Без кофеина</button>
+            </div>
+            <ul class="product-grid" id="product-grid"></ul>
+            <noscript><p>Включите JavaScript, чтобы выбрать позиции и собрать заказ.</p></noscript>
+          </div>
+          <aside class="order-summary" aria-labelledby="summary-title">
+            <h3 id="summary-title">Ваш заказ</h3>
+            <div class="pickup"><span class="pickup-mark" aria-hidden="true"></span> Самовывоз из кофейни</div>
+            <div class="order-empty" id="order-empty"><span class="empty-icon" aria-hidden="true"><i class="bag-icon"></i></span><em>Пока пусто</em><p>Выберите выпечку или кофе из меню.</p></div>
+            <ul class="basket-items" id="order-items" aria-label="Позиции заказа"></ul>
+            <div class="basket-total"><strong>Итого</strong><output id="order-total">0 ₽</output></div>
+            <button class="order-continue" id="order-continue" type="button" disabled>Продолжить заказ</button>
+            <p class="demo-note">Демонстрационный заказ</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="panel green footer" id="contacts" data-scene="7" data-surface="dark">
+    <div class="frame footer-inner">
+      <div><a href="#top" class="footer-brand">Конкурент</a><p>Кофейня и пекарня · демо-версия</p></div>
+      <div><h2>Филиалы и контакты</h2><p>Адреса и контакты кофейни пока не добавлены.</p></div>
+      <a class="pill pill-outline" href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <aside class="scroll-index" aria-hidden="true"><span id="scene-number">01 / 07</span><i></i><span id="scene-name">Начало</span></aside>
+
+  <dialog class="basket" id="basket" aria-labelledby="basket-title">
+    <div class="basket-panel">
+      <div class="basket-heading">
+        <h2 id="basket-title">Ваш заказ</h2>
+        <form method="dialog"><button class="close-button" type="submit" aria-label="Закрыть заказ" autofocus>×</button></form>
+      </div>
+      <p class="basket-empty" id="basket-empty">Выберите выпечку или кофе из меню.</p>
+      <ul class="basket-items" id="basket-items" aria-label="Позиции заказа"></ul>
+      <div class="basket-summary" id="basket-summary" hidden>
+        <div class="basket-total"><strong>Итого</strong><output id="basket-total"></output></div>
+        <p>Демонстрационный заказ можно скопировать как список.</p>
+        <button class="pill pill-green" id="copy-order" type="button">Скопировать заказ</button>
+        <textarea id="order-text" rows="6" aria-label="Список заказа для копирования" readonly hidden></textarea>
+        <span class="order-status" id="order-status" role="status"></span>
+      </div>
+    </div>
+  </dialog>
+  <p class="notice" id="notice" role="status"></p>
+</body>
+</html>
