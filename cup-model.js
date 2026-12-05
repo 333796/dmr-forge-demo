@@ -216,11 +216,11 @@
     }
     ctx.fillStyle = '#f4e6c3';
     ctx.font = '500 95px Cormorant, Georgia, serif';
-    ctx.fillText('К', 0, -51);
+    ctx.fillText('D', 0, -51);
     ctx.fillRect(-103, -53, 58, 2);
     ctx.fillRect(45, -53, 58, 2);
     ctx.font = '500 48px Cormorant, Georgia, serif';
-    ctx.fillText('КОНКУРЕНТ', 0, 24, 278);
+    ctx.fillText('DMR.FORGE', 0, 24, 278);
     ctx.font = '600 19px Golos, sans-serif';
     ctx.fillText('К О Ф Е Й Н Я', 0, 78);
     ctx.restore();
@@ -388,7 +388,7 @@
 
     const activeModel = model;
     Promise.all([
-      document.fonts.load('500 48px Cormorant', 'КОНКУРЕНТ'),
+      document.fonts.load('500 48px Cormorant', 'DMR.FORGE'),
       document.fonts.load('italic 500 64px Cormorant', 'чем кофе'),
       document.fonts.load('600 24px Golos', 'КОФЕЙНЯ')
     ]).then(() => {

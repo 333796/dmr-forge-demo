@@ -11,7 +11,7 @@ const menu = [
   { id: 'cappuccino', category: 'coffee', name: 'Капучино', detail: 'Эспрессо и молочная пена', portion: '200 мл', price: 250, image: 'ref-cappuccino', badge: 'Хит' },
   { id: 'flat-white', category: 'coffee', name: 'Флэт уайт', detail: 'Двойной эспрессо и молоко', portion: '200 мл', price: 270, image: 'ref-flat-white' },
   { id: 'latte', category: 'coffee', name: 'Латте', detail: 'Много молока и мягкий эспрессо', portion: '300 мл', price: 280, image: 'ref-latte' },
-  { id: 'raf', category: 'coffee', name: 'Раф «Конкурент»', detail: 'Эспрессо со сливками и ванилью', portion: '300 мл', price: 320, image: 'ref-raf', badge: 'Фирменный' },
+  { id: 'raf', category: 'coffee', name: 'Ванильный раф', detail: 'Эспрессо со сливками и ванилью', portion: '300 мл', price: 320, image: 'ref-raf', badge: 'Фирменный' },
   { id: 'iced-latte', category: 'cold', name: 'Айс-латте', detail: 'Эспрессо, молоко и лёд', portion: '350 мл', price: 280, image: 'iced-latte' },
   { id: 'cold-brew', category: 'cold', name: 'Колд брю', detail: 'Кофе холодного заваривания', portion: '300 мл', price: 270, image: 'ref-cold-brew' },
   { id: 'iced-raf', category: 'cold', name: 'Айс-раф карамель', detail: 'Холодный кофе со сливками', portion: '350 мл', price: 320, image: 'iced-latte' },
@@ -22,7 +22,7 @@ const menu = [
 ];
 
 const productById = new Map(menu.map(product => [product.id, product]));
-const storageKey = 'konkurent-bakery-cart-v1';
+const storageKey = 'dmr-forge-demo-cart-v1';
 const money = amount => `${amount.toLocaleString('ru-RU')}\u00a0₽`;
 const productGrid = document.querySelector('#product-grid');
 const filters = document.querySelector('#filters');
@@ -153,7 +153,7 @@ function renderBasket() {
     </li>`).join('');
   basketItems.innerHTML = items;
   orderItems.innerHTML = items;
-  orderText.value = ['Конкурент — заказ', ...selections.map(item => `${item.name} × ${item.quantity} — ${money(item.price * item.quantity)}`), `Итого: ${money(total)}`].join('\n');
+  orderText.value = ['DMR.Forge — демонстрационный заказ', ...selections.map(item => `${item.name} × ${item.quantity} — ${money(item.price * item.quantity)}`), `Итого: ${money(total)}`].join('\n');
   orderText.hidden = true;
   orderStatus.textContent = '';
   setOrderStep(basket.open && count ? 1 : 0);
