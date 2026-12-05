@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="580" viewBox="0 0 420 580">
+<defs>
+<linearGradient id="paper"><stop stop-color="#b5a68e"/><stop offset=".31" stop-color="#fbf0d9"/><stop offset=".72" stop-color="#f1e0bd"/><stop offset="1" stop-color="#b3a18a"/></linearGradient>
+<linearGradient id="kraft"><stop stop-color="#785637"/><stop offset=".28" stop-color="#c89b68"/><stop offset=".7" stop-color="#b18152"/><stop offset="1" stop-color="#6f4d35"/></linearGradient>
+<linearGradient id="lid"><stop stop-color="#171916"/><stop offset=".35" stop-color="#343831"/><stop offset=".75" stop-color="#252823"/><stop offset="1" stop-color="#121612"/></linearGradient>
+</defs>
+<path d="M48 108h324l-48 408c-6 35-42 48-114 48s-108-13-114-48Z" fill="url(#paper)" stroke="#88765d" stroke-width="2"/>
+<path d="M69 229c19 21 82 29 141 29s119-8 141-29l-25 208c-16 25-66 36-116 36s-102-11-117-36Z" fill="url(#kraft)" stroke="#a27750" stroke-width="1.5"/>
+<ellipse cx="210" cy="360" rx="81" ry="83" fill="#163b30"/>
+<ellipse cx="210" cy="360" rx="75" ry="76" fill="none" stroke="#e0c99a" stroke-width="2"/>
+<ellipse cx="210" cy="360" rx="70" ry="71" fill="none" stroke="#e0c99a" stroke-width="1"/>
+<path d="M175 329h70M185 393h50" stroke="#e0c99a" stroke-width="1.5"/>
+<text x="210" y="359" text-anchor="middle" fill="#f4e6c3" font-family="Georgia,serif" font-size="22">DMR.FORGE</text>
+<text x="210" y="380" text-anchor="middle" fill="#f4e6c3" font-family="system-ui,sans-serif" font-size="9" letter-spacing="3">ДЕМО</text>
+<path d="M95 516c24 28 67 36 115 36s90-8 115-36l-2 11c-16 23-59 35-113 35s-97-12-113-35Z" fill="#163b30"/>
+<path d="M36 104c3-19 11-36 27-42l9-21c9-22 63-29 138-29s130 7 139 29l10 21c15 6 22 23 25 42 0 22-82 37-174 37S36 126 36 104Z" fill="url(#lid)" stroke="#151814" stroke-width="2"/>
+<ellipse cx="210" cy="49" rx="139" ry="27" fill="#30332f" stroke="#50534c" stroke-width="2.5"/>
+<path d="M57 97c33 16 97 24 153 24s121-8 153-24" fill="none" stroke="#444841" stroke-width="3"/>
+<ellipse cx="255" cy="63" rx="17" ry="4" fill="#121511"/>
+</svg>
